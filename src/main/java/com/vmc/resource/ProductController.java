@@ -1,17 +1,12 @@
-package com.javatechie.resource;
+package com.vmc.resource;
 
-import com.javatechie.entity.Product;
-import com.javatechie.service.ProductService;
+import com.vmc.entity.Product;
+import com.vmc.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.graphql.data.method.annotation.Argument;
 import org.springframework.graphql.data.method.annotation.MutationMapping;
 import org.springframework.graphql.data.method.annotation.QueryMapping;
-import org.springframework.graphql.data.method.annotation.SubscriptionMapping;
 import org.springframework.stereotype.Controller;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
@@ -39,10 +34,12 @@ public class ProductController {
 
     }
 
-    @MutationMapping
+ /*   @MutationMapping
     @SubscriptionMapping
     public Product receiveNewShipment(@Argument int id, @Argument int quantity) {
         return service.receiveNewShipment(id, quantity);
 
     }
+
+  */
 }
